@@ -1,0 +1,44 @@
+[
+  {
+    "rank": 1,
+    "question_id": "Q07",
+    "difficulty": "easy",
+    "question": "What grade is assigned when a student fails due to shortage of attendance?",
+    "expected_answer": "Grade FR is assigned for failure due to shortage of attendance, requiring the student to repeat the course.",
+    "actual_answer": "The information about grades assigned when a student fails due to shortage of attendance is not explicitly mentioned in the supplied document. \n\nThis information could not be found in the supplied document.",
+    "retrieved_pages": [
+      196,
+      20,
+      198,
+      198
+    ],
+    "ground_truth_pages": [
+      20
+    ],
+    "failure_category": "retrieval / chunking",
+    "why_failed": "False refusal on an answerable question (retrieval missed or threshold too high).",
+    "proposed_fix": "Lower similarity_threshold slightly (e.g., 0.30 -> 0.25) or add hybrid BM25 + dense vector re-ranking for exact course codes/tables.",
+    "test_plan": "Run retrieval recall@4 on the missed ground-truth pages and verify the target page appears in top-4."
+  },
+  {
+    "rank": 2,
+    "question_id": "Q15",
+    "difficulty": "hard",
+    "question": "What are the three mandatory industry/orientation activities specified under Section E (Mandatory Visits/Workshop/Expert Lectures)?",
+    "expected_answer": "1) One industrial visit every semester for each branch; 2) A one-week workshop during winter break after the fifth semester on professional/industry/entrepreneurial orientation; 3) At least one expert lecture per semester for each branch.",
+    "actual_answer": "The three mandatory industry/orientation activities specified under Section E (Mandatory Visits/Workshop/Expert Lectures) are not explicitly listed in the retrieved document evidence.",
+    "retrieved_pages": [
+      189,
+      191,
+      190,
+      189
+    ],
+    "ground_truth_pages": [
+      19
+    ],
+    "failure_category": "retrieval / chunking",
+    "why_failed": "Missing key facts ['industrial visit', 'one-week workshop'] (1/3 matched); Retrieval missed ground-truth pages [19]; got [189, 191, 190, 189]",
+    "proposed_fix": "Lower similarity_threshold slightly (e.g., 0.30 -> 0.25) or add hybrid BM25 + dense vector re-ranking for exact course codes/tables.",
+    "test_plan": "Run retrieval recall@4 on the missed ground-truth pages and verify the target page appears in top-4."
+  }
+]
