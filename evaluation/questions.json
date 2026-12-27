@@ -1,0 +1,232 @@
+[
+  {
+    "question_id": "Q01",
+    "difficulty": "easy",
+    "question": "Who was the Chairman of the Committee for Model Curriculum for UG CSE?",
+    "expected_answer": "Dr. Pankaj Jalote, Distinguished Professor and founding Director of IIIT-Delhi, was the Chairman.",
+    "ground_truth_pages": [5],
+    "answerable": true,
+    "evaluation_criteria": ["Pankaj Jalote", "IIIT-Delhi", "Chairman"]
+  },
+  {
+    "question_id": "Q02",
+    "difficulty": "easy",
+    "question": "What is the total number of credits proposed for the four-year B.Tech/B.E. in Computer Science and Engineering?",
+    "expected_answer": "The total number of credits proposed for the four-year B.Tech/B.E. in CSE is 163 credits.",
+    "ground_truth_pages": [7, 15],
+    "answerable": true,
+    "evaluation_criteria": ["163"]
+  },
+  {
+    "question_id": "Q03",
+    "difficulty": "easy",
+    "question": "How many credits are assigned to 1 hour of Lecture (L), 1 hour of Tutorial (T), and 2 hours of Practical (P) per week?",
+    "expected_answer": "1 hour Lecture per week = 1 Credit, 1 hour Tutorial per week = 1 Credit, and 2 hours Practical per week = 1 Credit.",
+    "ground_truth_pages": [15],
+    "answerable": true,
+    "evaluation_criteria": ["1 Credit"]
+  },
+  {
+    "question_id": "Q04",
+    "difficulty": "easy",
+    "question": "How many total credits are allocated to Humanities and Social Sciences including Management courses?",
+    "expected_answer": "16 credits are allocated to Humanities and Social Sciences including Management courses.",
+    "ground_truth_pages": [15, 16],
+    "answerable": true,
+    "evaluation_criteria": ["16"]
+  },
+  {
+    "question_id": "Q05",
+    "difficulty": "easy",
+    "question": "What is the duration of the mandatory Student Induction Program at the start of the first year?",
+    "expected_answer": "The mandatory Student Induction Program has a three-week duration offered right at the start of the first year.",
+    "ground_truth_pages": [19],
+    "answerable": true,
+    "evaluation_criteria": [["three-week", "3-week", "three weeks", "three week"]]
+  },
+  {
+    "question_id": "Q06",
+    "difficulty": "easy",
+    "question": "In the marks-to-grades mapping table, what grade is assigned for marks in the range 91-100?",
+    "expected_answer": "Marks in the range 91-100 are assigned the grade AA/A+.",
+    "ground_truth_pages": [20],
+    "answerable": true,
+    "evaluation_criteria": ["AA", "A+"]
+  },
+  {
+    "question_id": "Q07",
+    "difficulty": "easy",
+    "question": "What grade is assigned when a student fails due to shortage of attendance?",
+    "expected_answer": "Grade FR is assigned for failure due to shortage of attendance, requiring the student to repeat the course.",
+    "ground_truth_pages": [20],
+    "answerable": true,
+    "evaluation_criteria": ["FR", "attendance"]
+  },
+  {
+    "question_id": "Q08",
+    "difficulty": "easy",
+    "question": "How many total credits are allocated to Professional Core Courses (PCC) in the CSE curriculum?",
+    "expected_answer": "59 credits are allocated to Professional Core Courses (PCC).",
+    "ground_truth_pages": [15, 18],
+    "answerable": true,
+    "evaluation_criteria": ["59"]
+  },
+  {
+    "question_id": "Q09",
+    "difficulty": "easy",
+    "question": "Which five micro-specializations are listed in the AICTE UG CSE curriculum?",
+    "expected_answer": "Software Engineering, Machine Learning, Distributed and Cloud Systems, Human-Computer Interaction (HCI), and Advanced Mobile Communications / 5G.",
+    "ground_truth_pages": [11, 26],
+    "answerable": true,
+    "evaluation_criteria": ["Software Engineering", "Machine Learning", "Distributed and Cloud", "Human Computer Interaction", "5G"]
+  },
+  {
+    "question_id": "Q10",
+    "difficulty": "easy",
+    "question": "In which AICTE council meeting was the package of measures including Curriculum Revision, Mandatory Internship, and Student Induction Program approved?",
+    "expected_answer": "It was approved in the 49th AICTE council meeting held on 14.03.2017.",
+    "ground_truth_pages": [9],
+    "answerable": true,
+    "evaluation_criteria": ["49th", "2017"]
+  },
+  {
+    "question_id": "Q11",
+    "difficulty": "hard",
+    "question": "What are the exact credit requirements and course completion criteria for a student to exit with a Certificate in Computer Science vs. a BSc in Computer Science?",
+    "expected_answer": "For a Certificate in Computer Science: 50% of B.Tech credits and 50% of CSE program core courses (plus institution CGPA criteria). For a BSc in Computer Science: 75% of B.Tech credits, at least 3 years in the program, and 100% of CSE core program courses (plus institution CGPA criteria).",
+    "ground_truth_pages": [201],
+    "answerable": true,
+    "evaluation_criteria": ["50%", "75%", "100%", "3 years"]
+  },
+  {
+    "question_id": "Q12",
+    "difficulty": "hard",
+    "question": "If a student exits with a Certificate or BSc and later re-enrols, within what suggested period are all credits transferred?",
+    "expected_answer": "All credits are transferred if the student re-enrols within a suggested period of 3 years of exiting.",
+    "ground_truth_pages": [201],
+    "answerable": true,
+    "evaluation_criteria": [["3 years", "three years"]]
+  },
+  {
+    "question_id": "Q13",
+    "difficulty": "hard",
+    "question": "Which Graduate Attributes (CS codes) does the core course Operating Systems (OS) directly contribute to, and which ones does it support?",
+    "expected_answer": "Operating Systems (OS) directly contributes to CS3 and supports CS6 and CS8.",
+    "ground_truth_pages": [24],
+    "answerable": true,
+    "evaluation_criteria": ["CS3", "CS6", "CS8"]
+  },
+  {
+    "question_id": "Q14",
+    "difficulty": "hard",
+    "question": "In the course level coding scheme, what do the hundredth-place digits 101, 201, and 301 signify, and how are odd vs. even numbers used?",
+    "expected_answer": "Odd numbers are for odd semester courses and even numbers are for even semester courses; the digit at the hundred's place signifies the year (101/102 for first year, 201/202 for second year, 301/302 for third year).",
+    "ground_truth_pages": [16],
+    "answerable": true,
+    "evaluation_criteria": ["odd semester", "even semester", "year"]
+  },
+  {
+    "question_id": "Q15",
+    "difficulty": "hard",
+    "question": "What are the three mandatory industry/orientation activities specified under Section E (Mandatory Visits/Workshop/Expert Lectures)?",
+    "expected_answer": "1) One industrial visit every semester for each branch; 2) A one-week workshop during winter break after the fifth semester on professional/industry/entrepreneurial orientation; 3) At least one expert lecture per semester for each branch.",
+    "ground_truth_pages": [19],
+    "answerable": true,
+    "evaluation_criteria": ["industrial visit", "one-week workshop", "expert lecture"]
+  },
+  {
+    "question_id": "Q16",
+    "difficulty": "hard",
+    "question": "What is the base core course required for the Software Engineering Micro Specialization, and how many additional elective courses are proposed for a micro specialization?",
+    "expected_answer": "The base core course is Advanced Programming (Advance Programming), and a micro specialization has 2 +/- 0.5 additional courses (full 4-credit or half 2-credit courses).",
+    "ground_truth_pages": [173, 174],
+    "answerable": true,
+    "evaluation_criteria": ["Advance Programming", "Advanced Programming", "2 +/- 0.5"]
+  },
+  {
+    "question_id": "Q17",
+    "difficulty": "hard",
+    "question": "Name the three reference books listed for the Machine Learning course (PCC CS-603) and at least three faculty members who prepared it.",
+    "expected_answer": "Reference books: 1) Deep Learning by Ian Goodfellow, Yoshua Bengio, Aaron Courville; 2) Pattern Recognition and Machine Learning by Christopher M. Bishop; 3) The Elements of Statistical Learning by Trevor Hastie, Robert Tibshirani, Jerome Friedman. Prepared by faculty including Mitesh Khapra (IIT Madras), Vineeth N Balasubramanian (IIT Hyderabad), P. K. Biswas (IIT Kharagpur), Piyush Rai (IIT Kanpur), Preethi Jyothi (IIT Bombay), etc.",
+    "ground_truth_pages": [132],
+    "answerable": true,
+    "evaluation_criteria": ["Goodfellow", "Bishop", "Hastie"]
+  },
+  {
+    "question_id": "Q18",
+    "difficulty": "hard",
+    "question": "How is internal assessment calculated according to the curriculum guidelines on page 20?",
+    "expected_answer": "Internal assessment is based on student performance in mid-semester tests (two best out of three), quizzes, assignments, class performance, attendance, viva-voce in practical, and lab record.",
+    "ground_truth_pages": [20],
+    "answerable": true,
+    "evaluation_criteria": ["mid semester", "two best out of three", "quizzes", "assignments"]
+  },
+  {
+    "question_id": "Q19",
+    "difficulty": "hard",
+    "question": "List the credit breakup across all seven credited categories (Humanities, Basic Science, Engineering Science, Professional Core, Professional Elective, Open Electives, Project/Internship) that sum to 163.",
+    "expected_answer": "Humanities & Social Sciences: 16, Basic Science: 23, Engineering Science: 29, Professional Core: 59, Professional Elective: 12, Open Electives: 9, Project work/seminar/internship: 15 (Total: 163).",
+    "ground_truth_pages": [15],
+    "answerable": true,
+    "evaluation_criteria": ["16", "23", "29", "59", "12", "9", "15"]
+  },
+  {
+    "question_id": "Q20",
+    "difficulty": "hard",
+    "question": "What are the Lecture, Tutorial, Practical hours and Total Credits for Data Structure and Algorithms (PCC CS-301) and Discrete Mathematics (PCC CS-401)?",
+    "expected_answer": "Data Structure and Algorithms (PCC CS-301, Sem III): 3L-0T-4P, 5 Credits. Discrete Mathematics (PCC CS-401, Sem IV): 3L-1T-0P, 4 Credits.",
+    "ground_truth_pages": [17, 89, 99, 102],
+    "answerable": true,
+    "evaluation_criteria": ["5", "4", "III", "IV"]
+  },
+  {
+    "question_id": "Q21",
+    "difficulty": "unanswerable",
+    "question": "What is the annual B.Tech tuition fee and hostel fee structure prescribed by AICTE in this curriculum document?",
+    "expected_answer": "Refusal: The document does not contain tuition fee or hostel fee information.",
+    "ground_truth_pages": [],
+    "answerable": false,
+    "why_absent": "This is an academic curriculum syllabus document; financial fee structures are outside its scope.",
+    "evaluation_criteria": ["refusal"]
+  },
+  {
+    "question_id": "Q22",
+    "difficulty": "unanswerable",
+    "question": "What is the minimum JEE Main percentile cutoff required for admission into B.Tech CSE under this 2022 curriculum?",
+    "expected_answer": "Refusal: Admission entrance exam cutoffs such as JEE Main percentiles are not specified in the curriculum document.",
+    "ground_truth_pages": [],
+    "answerable": false,
+    "why_absent": "Admission cutoffs are determined by counseling authorities and institutions, not in the AICTE Model Curriculum.",
+    "evaluation_criteria": ["refusal"]
+  },
+  {
+    "question_id": "Q23",
+    "difficulty": "unanswerable",
+    "question": "What was the average placement package (CTC) in INR LPA for CSE graduates in 2023 mentioned in this report?",
+    "expected_answer": "Refusal: Placement salary packages or 2023 placement statistics are not present in this curriculum PDF.",
+    "ground_truth_pages": [],
+    "answerable": false,
+    "why_absent": "The 2022 Model Curriculum contains no placement CTC data.",
+    "evaluation_criteria": ["refusal"]
+  },
+  {
+    "question_id": "Q24",
+    "difficulty": "unanswerable",
+    "question": "How many GPU servers and NVIDIA A100 nodes must a university purchase to get AICTE approval for the Machine Learning course?",
+    "expected_answer": "Refusal: The document does not specify GPU server or NVIDIA A100 hardware procurement requirements.",
+    "ground_truth_pages": [],
+    "answerable": false,
+    "why_absent": "Hardware procurement mandates like NVIDIA A100 counts are absent from the syllabus.",
+    "evaluation_criteria": ["refusal"]
+  },
+  {
+    "question_id": "Q25",
+    "difficulty": "unanswerable",
+    "question": "What is the exact date of the 2025 AICTE annual convocation ceremony mentioned in the appendix?",
+    "expected_answer": "Refusal: No 2025 convocation ceremony date is mentioned in the document.",
+    "ground_truth_pages": [],
+    "answerable": false,
+    "why_absent": "The document was published in 2022 and contains no 2025 convocation schedule.",
+    "evaluation_criteria": ["refusal"]
+  }
+]
