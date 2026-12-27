@@ -1,0 +1,20 @@
+# Core AI & PDF Processing
+pymupdf==2.3
+chromadb==1.5.9
+requests==2.34.2
+numpy==2.5.5
+pandas==3.1.2
+psutil==7.2.2
+pydantic==2.14.4
+python-dotenv==1.2.5
+
+# Frontend & Visualization
+streamlit==1.69.0
+plotly==7.3.0
+
+# Evaluation, Reporting & Exports
+openpyxl==3.1.5
+reportlab==5.2.0
+
+# Testing
+pytest==9.2.0
