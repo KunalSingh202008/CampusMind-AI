@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+*.key
+*.pem
+
+# Vector DB & Runtime Caches
+chroma_db/
+.chroma/
+*.sqlite3
+*.db
+
+# Logs & Temporary Files
+logs/
+*.log
+.DS_Store
+Thumbs.db
+~$*
+
+# Large Model Files (if any downloaded locally outside Ollama)
+*.gguf
+*.bin
+*.safetensors
+
+# Runtime Document & Activity Logs
+documents/registry.json
+data/activity_log.json
