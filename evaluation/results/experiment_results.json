@@ -1,0 +1,863 @@
+[
+  {
+    "question_id": "Q01",
+    "difficulty": "easy",
+    "question": "Who was the Chairman of the Committee for Model Curriculum for UG CSE?",
+    "expected_answer": "Dr. Pankaj Jalote, Distinguished Professor and founding Director of IIIT-Delhi, was the Chairman.",
+    "actual_answer": "The Chairman of the Committee for Model Curriculum for UG CSE was Dr. Pankaj Jalote, who was the Distinguished Professor and founding Director of IIIT-Delhi. This information is found in Passage 1, Page 5.",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      5,
+      215,
+      3,
+      10
+    ],
+    "ground_truth_pages": [
+      5
+    ],
+    "generated_citations": [
+      5
+    ],
+    "retrieved_passages": [
+      "[P.5 | sim=0.790] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n2\n\nCommittee for Model Curriculum\nS.No Name\nDesignation & Organization\n1\nDr.\n\nPankaj Jalote\nDistinguished Professor and founding Director,\nIIIT-Delhi.\n\n(Chairman)\n2\nDr.\n\nDheeraj Sanghi\nProfessor, Computer Science and En",
+      "[P.215 | sim=0.726] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n1\n\nCommittee and Area Experts\n\nExperts appointed by AICTE:\n●\nPankaj Jalote, Distinguished Professor and\nfounding Director, IIIT-Delhi (Chair)\n●\nManoj Singh Gaur, Director IIT Jammu\n●\nNutan Limaye, IIT Bombay\n●\nRamkumar,",
+      "[P.3 | sim=0.717] Revised Model Curriculum for\nUG Degree Course\nin\nComputer Science and Engineering\n(Engineering & Technology)\n\nALL INDIA COUNCIL FOR TECHNICAL EDUCATION\nNELSON MANDELA MARG, Vasant Kunj, New Delhi – 110070\nwww.aicte-india.org",
+      "[P.10 | sim=0.714] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n7\n\nDr. Anil Sharma, Assistant Director (P&AP), Mr. Rakesh Kumar Pandit, Young\nProfessional (P&AP); Ms. Nishtha Sehgal, IT Consultant and other office staff of AICTE.\n\nDr. Ramesh Unnikrishnan\nAdvisor – II (P&AP)"
+    ],
+    "response_time_seconds": 3.496,
+    "generation_time_seconds": 3.479,
+    "memory_mb": 113.82,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q02",
+    "difficulty": "easy",
+    "question": "What is the total number of credits proposed for the four-year B.Tech/B.E. in Computer Science and Engineering?",
+    "expected_answer": "The total number of credits proposed for the four-year B.Tech/B.E. in CSE is 163 credits.",
+    "actual_answer": "The total number of credits proposed for the four-year B.Tech/B.E. in Computer Science and Engineering is 163, as stated in Passage 1 [Page 15].",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      15,
+      201,
+      16,
+      26
+    ],
+    "ground_truth_pages": [
+      7,
+      15
+    ],
+    "generated_citations": [
+      15
+    ],
+    "retrieved_passages": [
+      "[P.15 | sim=0.748] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n12\n\nGENERAL COURSE STRUCTURE & THEME\nA. Definition of Credit:\n1 Hr. Lecture (L) per week\n1 Credit\n1 Hr. Tutorial (T) per week\n1 Credit\n1 Hr. Practical (P) per week\n0.5 Credit\n2 Hours Practical (P) per week\n1 Credit\n\nB.\n",
+      "[P.201 | sim=0.720] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n198\n\nAppendix 5\nRecommendations for Possible Exits for a B Tech CSE\n\nPreamble\nNEP2020 suggests that a student should have multiple exits.\n\nThis note suggests a possibility for B Tech CSE\nstudents.\n\nIt should be emphasiz",
+      "[P.16 | sim=0.710] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n13\n\nHSMC\nHumanities and Social Sciences including\nManagement courses\nPCC-CS\nProfessional core courses\nPEC -CS\nProfessional Elective courses\nOEC-CS\nOpen Elective courses\nLC\nLaboratory course\nMC\nMandatory courses\n\n Cours",
+      "[P.26 | sim=0.703] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n23\n\nMicro Specializations (and Professional Electives)\nBesides the core courses, programs normally have professional elective courses, which HEIs decide.\n\nIt\nis possible to use the electives to provide a limited special"
+    ],
+    "response_time_seconds": 3.207,
+    "generation_time_seconds": 3.188,
+    "memory_mb": 114.45,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q03",
+    "difficulty": "easy",
+    "question": "How many credits are assigned to 1 hour of Lecture (L), 1 hour of Tutorial (T), and 2 hours of Practical (P) per week?",
+    "expected_answer": "1 hour Lecture per week = 1 Credit, 1 hour Tutorial per week = 1 Credit, and 2 hours Practical per week = 1 Credit (1 hour Practical = 0.5 Credit).",
+    "actual_answer": "Based on the retrieved document evidence, the credit assignments are as follows:\n\n- 1 hour of Lecture (L) per week is assigned **1 credit**.  \n  [Passage 1 | File: AICTE_UG_CSE.pdf | Page 15]\n\n- 1 hour of Tutorial (T) per week is assigned **1 credit**.  \n  [Passage 1 | File: AICTE_UG_CSE.pdf | Page 15]\n\n- 2 hours of Practical (P) per week is assigned **1 credit**.  \n  [Passage 1 | File: AICTE_UG_CSE.pdf | Page 15]",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      15,
+      198,
+      198,
+      16
+    ],
+    "ground_truth_pages": [
+      15
+    ],
+    "generated_citations": [
+      15
+    ],
+    "retrieved_passages": [
+      "[P.15 | sim=0.671] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n12\n\nGENERAL COURSE STRUCTURE & THEME\nA. Definition of Credit:\n1 Hr. Lecture (L) per week\n1 Credit\n1 Hr. Tutorial (T) per week\n1 Credit\n1 Hr. Practical (P) per week\n0.5 Credit\n2 Hours Practical (P) per week\n1 Credit\n\nB.\n",
+      "[P.198 | sim=0.650] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n195\n\nOther Issues\nFinancial: If there is a fee to be paid for online content, the college should have a policy on that.\n\nTypically, if\nthe savings due to reduced faculty requirements are significant, then the fees for t",
+      "[P.198 | sim=0.647] So the full teaching load should be\nconsidered for the faculty.\n\nIn Mode 3, the load is much less, and in Mode 4, the load is only that we are asking\nthe faculty to also go through the course along with the students.\n\nIn these two modes, the college may consider\nthis as reduced load.\n\nHowever, their",
+      "[P.16 | sim=0.645] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n13\n\nHSMC\nHumanities and Social Sciences including\nManagement courses\nPCC-CS\nProfessional core courses\nPEC -CS\nProfessional Elective courses\nOEC-CS\nOpen Elective courses\nLC\nLaboratory course\nMC\nMandatory courses\n\n Cours"
+    ],
+    "response_time_seconds": 5.177,
+    "generation_time_seconds": 5.16,
+    "memory_mb": 113.9,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q04",
+    "difficulty": "easy",
+    "question": "How many total credits are allocated to Humanities and Social Sciences including Management courses?",
+    "expected_answer": "16 credits are allocated to Humanities and Social Sciences including Management courses.",
+    "actual_answer": "[Page 16] The total credits allocated to Humanities and Social Sciences including Management courses is 16.",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      16,
+      15,
+      13,
+      198
+    ],
+    "ground_truth_pages": [
+      15,
+      16
+    ],
+    "generated_citations": [
+      16
+    ],
+    "retrieved_passages": [
+      "[P.16 | sim=0.716] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n13\n\nHSMC\nHumanities and Social Sciences including\nManagement courses\nPCC-CS\nProfessional core courses\nPEC -CS\nProfessional Elective courses\nOEC-CS\nOpen Elective courses\nLC\nLaboratory course\nMC\nMandatory courses\n\n Cours",
+      "[P.15 | sim=0.638] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n12\n\nGENERAL COURSE STRUCTURE & THEME\nA. Definition of Credit:\n1 Hr. Lecture (L) per week\n1 Credit\n1 Hr. Tutorial (T) per week\n1 Credit\n1 Hr. Practical (P) per week\n0.5 Credit\n2 Hours Practical (P) per week\n1 Credit\n\nB.\n",
+      "[P.13 | sim=0.613] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n10\n\nGENERAL COURSE STRUCTURE\n& CREDIT DISTRIBUTION",
+      "[P.198 | sim=0.610] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n195\n\nOther Issues\nFinancial: If there is a fee to be paid for online content, the college should have a policy on that.\n\nTypically, if\nthe savings due to reduced faculty requirements are significant, then the fees for t"
+    ],
+    "response_time_seconds": 3.302,
+    "generation_time_seconds": 3.284,
+    "memory_mb": 113.76,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q05",
+    "difficulty": "easy",
+    "question": "What is the duration of the mandatory Student Induction Program at the start of the first year?",
+    "expected_answer": "The mandatory Student Induction Program has a three-week duration offered right at the start of the first year.",
+    "actual_answer": "The duration of the mandatory Student Induction Program (SIP) at the start of the first year is not explicitly stated in the provided document. However, it is mentioned that the SIP is a compulsory credit course and that it includes modules such as UHV-I and SIP modules 2 to 9. The document does not specify the exact duration of the program. \n\nThis information could not be found in the supplied document.",
+    "answerable": true,
+    "refused": true,
+    "retrieved_pages": [
+      19,
+      185,
+      192,
+      191
+    ],
+    "ground_truth_pages": [
+      19
+    ],
+    "generated_citations": [],
+    "retrieved_passages": [
+      "[P.19 | sim=0.726] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n16\n\nINDUCTION PROGRAM\nThe Essence and Details of Induction program can also be understood from the ‘Detailed\nGuide on Student Induction program’, as available on AICTE Portal,\n(Link:https://www.aicteindia.org/sites/defa",
+      "[P.185 | sim=0.691] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n182\n\nAppendix – II: A Guide to Induction Program\nIntroduction\nIn its 49th meeting, held on 14th March 2017, AICTE approved a package of measures for\nfurther improving the quality of technical education in the country. T",
+      "[P.192 | sim=0.609] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n189\n\n• Social Work Dimension\n\n• Details of the clubs will be based on local conditions.\n\n• Director or Principal or Dean of Student affairs will be the Chairman of Student\nActivity Cell\n\n• SIP Cell (or Induction Unit) w",
+      "[P.191 | sim=0.598] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n188\n\n• Ethical human conduct\nHaving Competence and Capabilities for Maintaining Health and Hygiene\nAppreciation and aspiration for excellence (merit) and gratitude for all\n\nAICTE will conduct periodic assessment to asce"
+    ],
+    "response_time_seconds": 4.045,
+    "generation_time_seconds": 4.018,
+    "memory_mb": 113.18,
+    "correct": false,
+    "citation_correct": false,
+    "hallucinated": false,
+    "failure_reason": "False refusal on an answerable question (retrieval missed or threshold too high).",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q06",
+    "difficulty": "easy",
+    "question": "In the marks-to-grades mapping table, what grade is assigned for marks in the range 91-100?",
+    "expected_answer": "Marks in the range 91-100 are assigned the grade AA/A+.",
+    "actual_answer": "[Page 20] In the marks-to-grades mapping table, the grade assigned for marks in the range 91-100 is AA/A+.",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      20,
+      16,
+      197,
+      197
+    ],
+    "ground_truth_pages": [
+      20
+    ],
+    "generated_citations": [
+      20
+    ],
+    "retrieved_passages": [
+      "[P.20 | sim=0.659] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n17\n\nNote: The internal assessment is based on the student’s performance in mid semester tests\n(two best out of three), quizzes, assignments, class performance, attendance, viva-voce in\npractical, lab record etc.\n\nG.\n\nMa",
+      "[P.16 | sim=0.624] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n13\n\nHSMC\nHumanities and Social Sciences including\nManagement courses\nPCC-CS\nProfessional core courses\nPEC -CS\nProfessional Elective courses\nOEC-CS\nOpen Elective courses\nLC\nLaboratory course\nMC\nMandatory courses\n\n Cours",
+      "[P.197 | sim=0.607] Evaluation\nIn Modes 1, 2, and 3, the complete evaluation is local, and hence there is no issue.\n\nIn Mode 4, we need to\nconsider an external evaluation and use that internally.\n\nThis is a challenge.\n\nThere is a difference in how to\nhandle this in a university versus an affiliating college.\n\nIn a univ",
+      "[P.197 | sim=0.599] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n194\n\nCourse Mapping\nEach course in the curriculum has course outcomes and the content defined by the university.\n\nTypically, we\nmay have some course outcomes which are important ones, and may be some outcome which is de"
+    ],
+    "response_time_seconds": 3.471,
+    "generation_time_seconds": 3.45,
+    "memory_mb": 112.43,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q07",
+    "difficulty": "easy",
+    "question": "What grade is assigned when a student fails due to shortage of attendance?",
+    "expected_answer": "Grade FR is assigned for failure due to shortage of attendance, requiring the student to repeat the course.",
+    "actual_answer": "The information about the grade assigned when a student fails due to shortage of attendance is not explicitly mentioned in the supplied document. \n\nThis information could not be found in the supplied document.",
+    "answerable": true,
+    "refused": true,
+    "retrieved_pages": [
+      196,
+      20,
+      197,
+      198
+    ],
+    "ground_truth_pages": [
+      20
+    ],
+    "generated_citations": [],
+    "retrieved_passages": [
+      "[P.196 | sim=0.630] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n193\n\nthe issue of lack of faculty in certain areas since the expertise required for handling evaluation is arguably\nlesser than the expertise required to teach the course.\n\nThe last mode (Mode 4) is where the online pro",
+      "[P.20 | sim=0.626] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n17\n\nNote: The internal assessment is based on the student’s performance in mid semester tests\n(two best out of three), quizzes, assignments, class performance, attendance, viva-voce in\npractical, lab record etc.\n\nG.\n\nMa",
+      "[P.197 | sim=0.600] Evaluation\nIn Modes 1, 2, and 3, the complete evaluation is local, and hence there is no issue.\n\nIn Mode 4, we need to\nconsider an external evaluation and use that internally.\n\nThis is a challenge.\n\nThere is a difference in how to\nhandle this in a university versus an affiliating college.\n\nIn a univ",
+      "[P.198 | sim=0.586] So the full teaching load should be\nconsidered for the faculty.\n\nIn Mode 3, the load is much less, and in Mode 4, the load is only that we are asking\nthe faculty to also go through the course along with the students.\n\nIn these two modes, the college may consider\nthis as reduced load.\n\nHowever, their"
+    ],
+    "response_time_seconds": 3.24,
+    "generation_time_seconds": 3.221,
+    "memory_mb": 112.2,
+    "correct": false,
+    "citation_correct": false,
+    "hallucinated": false,
+    "failure_reason": "False refusal on an answerable question (retrieval missed or threshold too high).",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q08",
+    "difficulty": "easy",
+    "question": "How many total credits are allocated to Professional Core Courses (PCC) in the CSE curriculum?",
+    "expected_answer": "59 credits are allocated to Professional Core Courses (PCC).",
+    "actual_answer": "The total credits allocated to Professional Core Courses (PCC) in the CSE curriculum are specified in Passage 2, where it is stated that the total number of credits for the four-year B.Tech/B.E. in Computer Science and Engineering is kept as 163. The Professional Core Courses are categorized under the \"Mandatory Courses\" section, with a total credit breakdown of 59 credits. \n\nThus, the total credits allocated to Professional Core Courses (PCC) in the CSE curriculum are [Page 15] 59.",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      24,
+      15,
+      18,
+      16
+    ],
+    "ground_truth_pages": [
+      15,
+      18
+    ],
+    "generated_citations": [
+      15
+    ],
+    "retrieved_passages": [
+      "[P.24 | sim=0.695] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n21\n\nCSE Core Courses\nFor the B Tech CSE program, students need to do as part of their common 1st year curriculum a course\non programming (“Introduction to Programming”) and two Math courses.\n\nThe list of core courses re",
+      "[P.15 | sim=0.684] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n12\n\nGENERAL COURSE STRUCTURE & THEME\nA. Definition of Credit:\n1 Hr. Lecture (L) per week\n1 Credit\n1 Hr. Tutorial (T) per week\n1 Credit\n1 Hr. Practical (P) per week\n0.5 Credit\n2 Hours Practical (P) per week\n1 Credit\n\nB.\n",
+      "[P.18 | sim=0.677] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n15\n\n7\nPCC CS-405 Advanced Programming\nIV\n3\n1\n0\n4\n8\nPCC CS-505 Introduction to Database\nSystems\nV\n3\n0\n4\n5\n9\nPCC CS-603 Machine Learning\nV\n3\n1\n0\n4\n10\nPCC CS-504 Theory of Computation\nVI\n3\n1\n0\n4\n11\nPEC CS-601 Introductory ",
+      "[P.16 | sim=0.676] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n13\n\nHSMC\nHumanities and Social Sciences including\nManagement courses\nPCC-CS\nProfessional core courses\nPEC -CS\nProfessional Elective courses\nOEC-CS\nOpen Elective courses\nLC\nLaboratory course\nMC\nMandatory courses\n\n Cours"
+    ],
+    "response_time_seconds": 4.179,
+    "generation_time_seconds": 4.158,
+    "memory_mb": 109.25,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q09",
+    "difficulty": "easy",
+    "question": "Which five micro-specializations are listed in the AICTE UG CSE curriculum?",
+    "expected_answer": "Software Engineering, Machine Learning, Distributed and Cloud Systems, Human-Computer Interaction (HCI), and Advanced Mobile Communications / 5G.",
+    "actual_answer": "The five micro-specializations listed in the AICTE UG CSE curriculum are:\n\n1. Software Engineering Micro Specialization [Page 173]  \n2. Machine Learning Micro Specialization [Page 173]  \n3. Distributed and Cloud Systems Micro Specialization [Page 173]  \n4. Human-Computer Interaction (HCI) Micro Specialization [Page 173]  \n5. Advanced Mobile Communications / 5G Micro Specialization [Page 173]  \n\nThese are explicitly mentioned in the document as part of the micro-specializations section.",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      173,
+      26,
+      174,
+      11
+    ],
+    "ground_truth_pages": [
+      11,
+      26
+    ],
+    "generated_citations": [
+      173
+    ],
+    "retrieved_passages": [
+      "[P.173 | sim=0.848] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n170\n\nProfessional Electives and Micro Specializations\nBesides the core courses, programs normally have professional elective courses.\n\nEach HEI decides the\nelectives it can or wishes to offer.\n\nIn some areas may be desi",
+      "[P.26 | sim=0.844] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n23\n\nMicro Specializations (and Professional Electives)\nBesides the core courses, programs normally have professional elective courses, which HEIs decide.\n\nIt\nis possible to use the electives to provide a limited special",
+      "[P.174 | sim=0.783] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n171\n\n1.\n\nSoftware Engineering Micro Specialization\nGoal: The aim of this specialization is to provide an understanding of the importance and role of software\nengineering, an understanding of the important sub-areas of s",
+      "[P.11 | sim=0.773] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n8\n\nTable of Contents\nS. No.\nTitle\nFrom\nTo\n1\nGeneral Course Structure & Theme\n10\n17\n2\nFramework for CSE Curriculum Design :\n\n• Context and Background\n\n• Graduate Attributes\n18\n20\n3\nCSE Core Courses:\n• Coverage of CS Grad"
+    ],
+    "response_time_seconds": 5.038,
+    "generation_time_seconds": 5.021,
+    "memory_mb": 100.67,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q10",
+    "difficulty": "easy",
+    "question": "In which AICTE council meeting was the package of measures including Curriculum Revision, Mandatory Internship, and Student Induction Program approved?",
+    "expected_answer": "It was approved in the 49th AICTE council meeting held on 14.03.2017.",
+    "actual_answer": "The package of measures including Curriculum Revision, Mandatory Internship, and Student Induction Program was approved in the 49th council meeting of AICTE held on 14.03.2017. This information is cited in Passage 3 [Page 9].",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      191,
+      19,
+      9,
+      218
+    ],
+    "ground_truth_pages": [
+      9
+    ],
+    "generated_citations": [
+      9
+    ],
+    "retrieved_passages": [
+      "[P.191 | sim=0.708] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n188\n\n• Ethical human conduct\nHaving Competence and Capabilities for Maintaining Health and Hygiene\nAppreciation and aspiration for excellence (merit) and gratitude for all\n\nAICTE will conduct periodic assessment to asce",
+      "[P.19 | sim=0.692] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n16\n\nINDUCTION PROGRAM\nThe Essence and Details of Induction program can also be understood from the ‘Detailed\nGuide on Student Induction program’, as available on AICTE Portal,\n(Link:https://www.aicteindia.org/sites/defa",
+      "[P.9 | sim=0.689] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\nPREFACE\nTaking cognizance of growing concern about quality of technical education in India,\nAICTE in its 49th council meeting held on 14.03.2017 approved a package of measures\nfor improving quality of technical education",
+      "[P.218 | sim=0.687] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n4\n\nALL INDIA COUNCIL FOR TECHNICAL EDUCATION\nNelson Mandela Marg, Vasant Kunj, New Delhi 110070\nwww.aicte-india.org"
+    ],
+    "response_time_seconds": 4.16,
+    "generation_time_seconds": 4.145,
+    "memory_mb": 100.73,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q11",
+    "difficulty": "hard",
+    "question": "What are the exact credit requirements and course completion criteria for a student to exit with a Certificate in Computer Science vs. a BSc in Computer Science?",
+    "expected_answer": "For a Certificate in Computer Science: 50% of B.Tech credits and 50% of CSE program core courses (plus institution CGPA criteria). For a BSc in Computer Science: 75% of B.Tech credits, at least 3 years in the program, and 100% of CSE core program courses (plus institution CGPA criteria).",
+    "actual_answer": "The exact credit requirements and course completion criteria for a student to exit with a Certificate in Computer Science vs. a BSc in Computer Science are as follows:\n\n**Certificate in Computer Science**:\n- A student should be able to get a certificate if he/she completes:\n  1. 50% of the credits for B Tech.\n  2. 50% of CSE program core courses (some specific courses may be specified, so the leaving student has decent skills).\n  3. Institution may specify some CGPA requirements.\n\n**BSc in Computer Science**:\n- A student should be able to get a BSc if he/she completes:\n  1. 75% of the credits for B Tech, and at least 3 years in the program.\n  2. 100% of CSE core program courses.\n  3. Institution may specify some CGPA requirements.\n  4. With BSc, the student is eligible for entry into programs which take BSc as eligibility criteria.\n\nThe document does not provide specific page numbers for the exact credit requirements and course completion criteria for the Certificate and BSc exits. The relevant passages are from pages 201 and 15 of the document.",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      201,
+      15,
+      24,
+      26
+    ],
+    "ground_truth_pages": [
+      201
+    ],
+    "generated_citations": [
+      201
+    ],
+    "retrieved_passages": [
+      "[P.201 | sim=0.708] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n198\n\nAppendix 5\nRecommendations for Possible Exits for a B Tech CSE\n\nPreamble\nNEP2020 suggests that a student should have multiple exits.\n\nThis note suggests a possibility for B Tech CSE\nstudents.\n\nIt should be emphasiz",
+      "[P.15 | sim=0.654] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n12\n\nGENERAL COURSE STRUCTURE & THEME\nA. Definition of Credit:\n1 Hr. Lecture (L) per week\n1 Credit\n1 Hr. Tutorial (T) per week\n1 Credit\n1 Hr. Practical (P) per week\n0.5 Credit\n2 Hours Practical (P) per week\n1 Credit\n\nB.\n",
+      "[P.24 | sim=0.648] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n21\n\nCSE Core Courses\nFor the B Tech CSE program, students need to do as part of their common 1st year curriculum a course\non programming (“Introduction to Programming”) and two Math courses.\n\nThe list of core courses re",
+      "[P.26 | sim=0.641] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n23\n\nMicro Specializations (and Professional Electives)\nBesides the core courses, programs normally have professional elective courses, which HEIs decide.\n\nIt\nis possible to use the electives to provide a limited special"
+    ],
+    "response_time_seconds": 7.035,
+    "generation_time_seconds": 7.008,
+    "memory_mb": 99.54,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q12",
+    "difficulty": "hard",
+    "question": "If a student exits with a Certificate or BSc and later re-enrols, within what suggested period are all credits transferred?",
+    "expected_answer": "All credits are transferred if the student re-enrols within a suggested period of 3 years of exiting.",
+    "actual_answer": "[Page 201] It is suggested that all credits will be transferred, if the student enrols back within a limited period (suggested: 3 years) of exiting.",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      201,
+      15,
+      26,
+      20
+    ],
+    "ground_truth_pages": [
+      201
+    ],
+    "generated_citations": [
+      201
+    ],
+    "retrieved_passages": [
+      "[P.201 | sim=0.677] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n198\n\nAppendix 5\nRecommendations for Possible Exits for a B Tech CSE\n\nPreamble\nNEP2020 suggests that a student should have multiple exits.\n\nThis note suggests a possibility for B Tech CSE\nstudents.\n\nIt should be emphasiz",
+      "[P.15 | sim=0.592] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n12\n\nGENERAL COURSE STRUCTURE & THEME\nA. Definition of Credit:\n1 Hr. Lecture (L) per week\n1 Credit\n1 Hr. Tutorial (T) per week\n1 Credit\n1 Hr. Practical (P) per week\n0.5 Credit\n2 Hours Practical (P) per week\n1 Credit\n\nB.\n",
+      "[P.26 | sim=0.591] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n23\n\nMicro Specializations (and Professional Electives)\nBesides the core courses, programs normally have professional elective courses, which HEIs decide.\n\nIt\nis possible to use the electives to provide a limited special",
+      "[P.20 | sim=0.581] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n17\n\nNote: The internal assessment is based on the student’s performance in mid semester tests\n(two best out of three), quizzes, assignments, class performance, attendance, viva-voce in\npractical, lab record etc.\n\nG.\n\nMa"
+    ],
+    "response_time_seconds": 3.684,
+    "generation_time_seconds": 3.666,
+    "memory_mb": 99.59,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q13",
+    "difficulty": "hard",
+    "question": "Which Graduate Attributes (CS codes) does the core course Operating Systems (OS) directly contribute to, and which ones does it support?",
+    "expected_answer": "Operating Systems (OS) directly contributes to CS3 and supports CS6 and CS8.",
+    "actual_answer": "The core course Operating Systems (OS) directly contributes to the Graduate Attributes listed as follows:  \n- **CS1**: Proficiency in writing in at least two dissimilar programming languages programs of modest complexity which are: readable, tested for correctness, efficient, and secure.  \n- **CS2**: Ability to design and apply appropriate algorithms and data structures for evolving efficient computing based solutions for new problems.  \n- **CS3**: Ability to design and apply appropriate algorithms and data structures for evolving efficient computing based solutions for new problems.  \n\nThe course supports the following Graduate Attributes:  \n- **CS4**: Ability to design and apply appropriate algorithms and data structures for evolving efficient computing based solutions for new problems.  \n- **CS6**: Ability to design and apply appropriate algorithms and data structures for evolving efficient computing based solutions for new problems.  \n\nThese details are explicitly stated in [Page 24] of the document.",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      25,
+      22,
+      24,
+      133
+    ],
+    "ground_truth_pages": [
+      24
+    ],
+    "generated_citations": [
+      24
+    ],
+    "retrieved_passages": [
+      "[P.25 | sim=0.777] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n22\n\nCoverage of CS Graduate Attributes by the Core Courses\nThis table summarizes which CS GAs different courses contribute to. For each GA, list of main courses is\ngiven – these are the courses which directly contribute",
+      "[P.22 | sim=0.718] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n19\n\nHEIs differ considerably in types of assignments/labs/projects they give.\n\nAlso, this is where there is\na perceived deficiency in education – while theory is covered suitable assignments/labs are not give\nfor studen",
+      "[P.24 | sim=0.716] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n21\n\nCSE Core Courses\nFor the B Tech CSE program, students need to do as part of their common 1st year curriculum a course\non programming (“Introduction to Programming”) and two Math courses.\n\nThe list of core courses re",
+      "[P.133 | sim=0.710] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n130\n\nPCC CS-403\nOperating Systems\n3L:0T:4P\n5 Credits\n\nPrerequisites details:\n1. Familiarity with the C/C++ programming language\n2. PCC 402: Computer Organization and Computer Architecture\n3. CS403 to be scheduled in sem"
+    ],
+    "response_time_seconds": 6.078,
+    "generation_time_seconds": 6.057,
+    "memory_mb": 99.62,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q14",
+    "difficulty": "hard",
+    "question": "In the course level coding scheme, what do the hundredth-place digits 101, 201, and 301 signify, and how are odd vs. even numbers used?",
+    "expected_answer": "Odd numbers are for odd semester courses and even numbers are for even semester courses; the digit at the hundred's place signifies the year (101/102 for first year, 201/202 for second year, 301/302 for third year).",
+    "actual_answer": "The course level coding scheme uses three-digit numbers as suffixes with the Course Code to identify the level of the course. The hundredth-place digit signifies the year in which the course is offered. For example:\n\n- 101, 102, ... are for first year courses.\n- 201, 202, ... are for second year courses.\n- 301, 302, ... are for third year courses.\n\nOdd numbers (e.g., 101, 201, 301) are used for odd semester courses, and even numbers (e.g., 102, 202, 302) are used for even semester courses. This information is found in [Passage 1 | File: AICTE_UG_CSE.pdf | Page 16].",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      16,
+      89,
+      64,
+      63
+    ],
+    "ground_truth_pages": [
+      16
+    ],
+    "generated_citations": [
+      16
+    ],
+    "retrieved_passages": [
+      "[P.16 | sim=0.678] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n13\n\nHSMC\nHumanities and Social Sciences including\nManagement courses\nPCC-CS\nProfessional core courses\nPEC -CS\nProfessional Elective courses\nOEC-CS\nOpen Elective courses\nLC\nLaboratory course\nMC\nMandatory courses\n\n Cours",
+      "[P.89 | sim=0.600] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n86\n\nSEMESTER III\n\nPCC CS-301 Data Structure and Algorithms 3L:0T:4P\n5 Credits\n\nLearning outcomes of the course (i.e. statements on students’ understanding and skills at the end of the\ncourse the student shall have):\nEss",
+      "[P.64 | sim=0.596] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n61\n\nModule IX: Pointers, Idea of pointers, Defining pointers, Use of Pointers in self-referential\nstructures, notion of linked list (no implementation)\nModule X: File handling (only if time is available, otherwise shoul",
+      "[P.63 | sim=0.586] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n60\n\nESC-201\nProgramming\nfor\nProblem Solving\n3L:0T:4P\n5 Credits\n\nCourse Objectives:\n1. To learn the fundamentals of computers.\n2. To understand the various steps in program development.\n3. To learn the syntax and semanti"
+    ],
+    "response_time_seconds": 5.534,
+    "generation_time_seconds": 5.521,
+    "memory_mb": 99.66,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q15",
+    "difficulty": "hard",
+    "question": "What are the three mandatory industry/orientation activities specified under Section E (Mandatory Visits/Workshop/Expert Lectures)?",
+    "expected_answer": "1) One industrial visit every semester for each branch; 2) A one-week workshop during winter break after the fifth semester on professional/industry/entrepreneurial orientation; 3) At least one expert lecture per semester for each branch.",
+    "actual_answer": "The three mandatory industry/orientation activities specified under Section E (Mandatory Visits/Workshop/Expert Lectures) are:  \n1. **Visit to a Local Area** ([Page 189])  \n2. **Lectures by Eminent People** ([Page 189])  \n3. **Proficiency Modules** ([Page 189])  \n\nThese activities are outlined in the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering.",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      189,
+      191,
+      190,
+      69
+    ],
+    "ground_truth_pages": [
+      19
+    ],
+    "generated_citations": [
+      189
+    ],
+    "retrieved_passages": [
+      "[P.189 | sim=0.619] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n186\n\nSIP Module 2: Physical Health and Related Activities\n\n51 hours\nThis module is intended to help understand the basic principles to remain healthy and\nfit and practice them through a healthy routine which includes ex",
+      "[P.191 | sim=0.613] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n188\n\n• Ethical human conduct\nHaving Competence and Capabilities for Maintaining Health and Hygiene\nAppreciation and aspiration for excellence (merit) and gratitude for all\n\nAICTE will conduct periodic assessment to asce",
+      "[P.190 | sim=0.612] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n187\n\nWeek 1\nInaugural Function\n\nRegular SIP Activities (See Hours Plan)\nWeek 2\nRegular SIP Activities (See Hours Plan)\nWeek 3\nRegular SIP Activities (See Hours Plan)\n\nValedictory and Closing Ceremony (Celebration)\n\nImpl",
+      "[P.69 | sim=0.601] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n66\n\nESC-202\nWorkshop/Manufacturing\nPractices\n1L:0T:4P 3 Credits\n\nCourse Objective:\n1.\n\nTo provide exposure to the students with hands on experience on various basic engineering\npractices in Civil, Mechanical, Electrical"
+    ],
+    "response_time_seconds": 4.578,
+    "generation_time_seconds": 4.566,
+    "memory_mb": 97.59,
+    "correct": false,
+    "citation_correct": false,
+    "hallucinated": false,
+    "failure_reason": "Missing key facts ['industrial visit', 'one-week workshop'] (1/3 matched); Retrieval missed ground-truth pages [19]; got [189, 191, 190, 69]",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q16",
+    "difficulty": "hard",
+    "question": "What is the base core course required for the Software Engineering Micro Specialization, and how many additional elective courses are proposed for a micro specialization?",
+    "expected_answer": "The base core course is Advanced Programming (Advance Programming), and a micro specialization has 2 +/- 0.5 additional courses (full 4-credit or half 2-credit courses).",
+    "actual_answer": "The base core course required for the Software Engineering Micro Specialization is **Advance Programming** (as listed in Passage 3, Page 174). \n\nThe number of additional elective courses proposed for a micro specialization is **2 +/- 0.5**, as stated in Passage 3, Page 174.",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      173,
+      26,
+      174,
+      24
+    ],
+    "ground_truth_pages": [
+      173,
+      174
+    ],
+    "generated_citations": [
+      174
+    ],
+    "retrieved_passages": [
+      "[P.173 | sim=0.839] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n170\n\nProfessional Electives and Micro Specializations\nBesides the core courses, programs normally have professional elective courses.\n\nEach HEI decides the\nelectives it can or wishes to offer.\n\nIn some areas may be desi",
+      "[P.26 | sim=0.828] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n23\n\nMicro Specializations (and Professional Electives)\nBesides the core courses, programs normally have professional elective courses, which HEIs decide.\n\nIt\nis possible to use the electives to provide a limited special",
+      "[P.174 | sim=0.800] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n171\n\n1.\n\nSoftware Engineering Micro Specialization\nGoal: The aim of this specialization is to provide an understanding of the importance and role of software\nengineering, an understanding of the important sub-areas of s",
+      "[P.24 | sim=0.735] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n21\n\nCSE Core Courses\nFor the B Tech CSE program, students need to do as part of their common 1st year curriculum a course\non programming (“Introduction to Programming”) and two Math courses.\n\nThe list of core courses re"
+    ],
+    "response_time_seconds": 4.044,
+    "generation_time_seconds": 4.031,
+    "memory_mb": 97.6,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q17",
+    "difficulty": "hard",
+    "question": "Name the three reference books listed for the Machine Learning course (PCC CS-603) and at least three faculty members who prepared it.",
+    "expected_answer": "Reference books: 1) Deep Learning by Ian Goodfellow, Yoshua Bengio, Aaron Courville; 2) Pattern Recognition and Machine Learning by Christopher M. Bishop; 3) The Elements of Statistical Learning by Trevor Hastie, Robert Tibshirani, Jerome Friedman. Prepared by faculty including Mitesh Khapra (IIT Madras), Vineeth N Balasubramanian (IIT Hyderabad), P. K. Biswas (IIT Kharagpur), Piyush Rai (IIT Kanpur), Preethi Jyothi (IIT Bombay), etc.",
+    "actual_answer": "The three reference books listed for the Machine Learning course (PCC CS-603) are:  \n1. Ian Goodfellow, Yoshoua Bengio, and Aaron Courville, *Deep Learning* (Page 129)  \n2. Christopher M. Bishop, *Pattern Recognition and Machine Learning* (Page 129)  \n3. Trevor Hastie, Robert Tibshirani, and Jerome Friedman, *The Elements of Statistical Learning* (Page 129)  \n\nThe faculty members who prepared the course are:  \n1. Mitesh Khapra, IIT Madras (Page 126)  \n2. Vineeth N Balasubramanian, IIT Hyderabad (Page 126)  \n3. P. K. Biswas, IIT Kharagpur (Page 126)",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      53,
+      132,
+      126,
+      70
+    ],
+    "ground_truth_pages": [
+      132
+    ],
+    "generated_citations": [
+      129,
+      126
+    ],
+    "retrieved_passages": [
+      "[P.53 | sim=0.718] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n50\n\nReference Books:\n\nS.\n\nNo.\n\nTitle\n1.\n\nThe Big Book of Maker Skills: Tools & Techniques for Building Great Tech Projects.\n\nChris Hackett.\n\nWeldon Owen; 2018.\n\nISBN-13: 978-1681884325.\n\n2.\n\nThe Total Inventors Manual (",
+      "[P.132 | sim=0.702] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n129\n\nReference Books:\n1. Ian Goodfellow, Yoshoua Bengio, and Aaron Courville Deep Learning MIT Press Ltd,\nIllustrated edition\n2. Christopher M. Bishop Pattern Recognition and Machine Learning - Springer, 2nd edition\n3. ",
+      "[P.126 | sim=0.694] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n123\n\nPCC CS-603\nMachine Learning\n3L:1T:0P\n4 Credits\n\nLearning Outcomes of the course (i.e., statements on students’ understanding and skills at the end of\nthe course the student shall have):\nEssential:\n1.\n\nUnderstanding",
+      "[P.70 | sim=0.682] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n67\n\nSuggested Text/Reference Books:\n1.\n\nHajra Choudhury S.K., Hajra Choudhury A.K. and Nirjhar Roy S.K., “Elements of Workshop\nTechnology”, Vol.\n\nI 2008 and Vol.\n\nII 2010, Media promoters and publishers private limited,"
+    ],
+    "response_time_seconds": 5.57,
+    "generation_time_seconds": 5.555,
+    "memory_mb": 97.6,
+    "correct": true,
+    "citation_correct": false,
+    "hallucinated": true,
+    "failure_reason": "Hallucinated page citations [129]",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q18",
+    "difficulty": "hard",
+    "question": "How is internal assessment calculated according to the curriculum guidelines on page 20?",
+    "expected_answer": "Internal assessment is based on student performance in mid-semester tests (two best out of three), quizzes, assignments, class performance, attendance, viva-voce in practical, and lab record.",
+    "actual_answer": "According to the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering, the internal assessment is calculated based on the student's performance in mid-term tests (two best out of three), quizzes, assignments, class performance, attendance, viva-voce in practical, and lab records. This is specified in [Passage 1 | File: AICTE_UG_CSE.pdf | Page 20].",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      20,
+      197,
+      196,
+      197
+    ],
+    "ground_truth_pages": [
+      20
+    ],
+    "generated_citations": [
+      20
+    ],
+    "retrieved_passages": [
+      "[P.20 | sim=0.681] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n17\n\nNote: The internal assessment is based on the student’s performance in mid semester tests\n(two best out of three), quizzes, assignments, class performance, attendance, viva-voce in\npractical, lab record etc.\n\nG.\n\nMa",
+      "[P.197 | sim=0.659] Evaluation\nIn Modes 1, 2, and 3, the complete evaluation is local, and hence there is no issue.\n\nIn Mode 4, we need to\nconsider an external evaluation and use that internally.\n\nThis is a challenge.\n\nThere is a difference in how to\nhandle this in a university versus an affiliating college.\n\nIn a univ",
+      "[P.196 | sim=0.622] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n193\n\nthe issue of lack of faculty in certain areas since the expertise required for handling evaluation is arguably\nlesser than the expertise required to teach the course.\n\nThe last mode (Mode 4) is where the online pro",
+      "[P.197 | sim=0.611] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n194\n\nCourse Mapping\nEach course in the curriculum has course outcomes and the content defined by the university.\n\nTypically, we\nmay have some course outcomes which are important ones, and may be some outcome which is de"
+    ],
+    "response_time_seconds": 4.2,
+    "generation_time_seconds": 4.183,
+    "memory_mb": 97.09,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q19",
+    "difficulty": "hard",
+    "question": "List the credit breakup across all seven credited categories (Humanities, Basic Science, Engineering Science, Professional Core, Professional Elective, Open Electives, Project/Internship) that sum to 163.",
+    "expected_answer": "Humanities & Social Sciences: 16, Basic Science: 23, Engineering Science: 29, Professional Core: 59, Professional Elective: 12, Open Electives: 9, Project work/seminar/internship: 15 (Total: 163).",
+    "actual_answer": "The credit breakup across all seven credited categories (Humanities, Basic Science, Engineering Science, Professional Core, Professional Elective, Open Electives, Project/Internship) is as follows, based on the document evidence:\n\n1. **Humanities and Social Sciences including Management courses (HS)**: 16 credits  \n   [Page 16]\n\n2. **Basic Science courses (BSC)**: 23 credits  \n   [Page 16]\n\n3. **Engineering Science courses including workshop, drawing, basics of electrical/mechanical/computer etc. (ESC)**: 29 credits  \n   [Page 16]\n\n4. **Professional Core courses (PEC -CS)**: 59 credits  \n   [Page 16]\n\n5. **Professional Elective courses (PEC -CS)**: 12 credits  \n   [Page 16]\n\n6. **Open Elective courses (OEC -CS)**: 9 credits  \n   [Page 16]\n\n7. **Project work, seminar and internship in industry or elsewhere (Project/Internship)**: 15 credits  \n   [Page 16]\n\nTotal: 163 credits  \n[Page 16]",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      16,
+      15,
+      26,
+      25
+    ],
+    "ground_truth_pages": [
+      15
+    ],
+    "generated_citations": [
+      16
+    ],
+    "retrieved_passages": [
+      "[P.16 | sim=0.659] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n13\n\nHSMC\nHumanities and Social Sciences including\nManagement courses\nPCC-CS\nProfessional core courses\nPEC -CS\nProfessional Elective courses\nOEC-CS\nOpen Elective courses\nLC\nLaboratory course\nMC\nMandatory courses\n\n Cours",
+      "[P.15 | sim=0.647] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n12\n\nGENERAL COURSE STRUCTURE & THEME\nA. Definition of Credit:\n1 Hr. Lecture (L) per week\n1 Credit\n1 Hr. Tutorial (T) per week\n1 Credit\n1 Hr. Practical (P) per week\n0.5 Credit\n2 Hours Practical (P) per week\n1 Credit\n\nB.\n",
+      "[P.26 | sim=0.619] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n23\n\nMicro Specializations (and Professional Electives)\nBesides the core courses, programs normally have professional elective courses, which HEIs decide.\n\nIt\nis possible to use the electives to provide a limited special",
+      "[P.25 | sim=0.610] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n22\n\nCoverage of CS Graduate Attributes by the Core Courses\nThis table summarizes which CS GAs different courses contribute to. For each GA, list of main courses is\ngiven – these are the courses which directly contribute"
+    ],
+    "response_time_seconds": 6.777,
+    "generation_time_seconds": 6.761,
+    "memory_mb": 96.37,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q20",
+    "difficulty": "hard",
+    "question": "What are the Lecture, Tutorial, Practical hours and Total Credits for Data Structure and Algorithms (PCC CS-301) and Discrete Mathematics (PCC CS-401)?",
+    "expected_answer": "Data Structure and Algorithms (PCC CS-301, Sem III): 3L-0T-4P, 5 Credits. Discrete Mathematics (PCC CS-401, Sem IV): 3L-1T-0P, 4 Credits.",
+    "actual_answer": "The Lecture, Tutorial, and Practical hours for **Data Structure and Algorithms (PCC CS-301)** are **3L:0T:4P**, and the total credits are **5**. This information is found in Passage 2, Page 89.\n\nThe Lecture, Tutorial, and Practical hours for **Discrete Mathematics (PCC CS-401)** are **3L:1T:0P**, and the total credits are **4**. This information is found in Passage 1, Page 99.",
+    "answerable": true,
+    "refused": false,
+    "retrieved_pages": [
+      99,
+      89,
+      102,
+      203
+    ],
+    "ground_truth_pages": [
+      17,
+      89,
+      99,
+      102
+    ],
+    "generated_citations": [
+      89,
+      99
+    ],
+    "retrieved_passages": [
+      "[P.99 | sim=0.763] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n96\n\nSEMESTER IV\n\nPCC CS-401\nDiscrete Mathematics\n3L:1T:0P\n4 Credits\n\nPrerequisites remark:\nFamiliarity with some mathematical notation, ideas and concepts covered at the pre-college levels.\n\nLearning Outcomes of the cou",
+      "[P.89 | sim=0.753] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n86\n\nSEMESTER III\n\nPCC CS-301 Data Structure and Algorithms 3L:0T:4P\n5 Credits\n\nLearning outcomes of the course (i.e. statements on students’ understanding and skills at the end of the\ncourse the student shall have):\nEss",
+      "[P.102 | sim=0.721] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n99\n\nDetailed Contents for Desirable Learning Outcomes (optional, <= 3 modules):\nModule\nTopics\nPedagogy\nteaching\nsuggestions\nNature of lab /\nassignment / practice\nModule 7:\nAlgebra.\n\n(1.5 weeks)\nGroup, Permutation Groups",
+      "[P.203 | sim=0.706] AICTE Model Curriculum in Computer Science and Engineering(UG Engineering & Technology)\nMATHEMATICS 3\n2L:0T:0P\n2 CREDITS\nThis will be a need based customized course for different branches with modules chosen from the\nfollowing:\n1.\n\nPartial Differential Equations (5c, 5d)\n2.\n\nNumerical Methods (Modul"
+    ],
+    "response_time_seconds": 4.604,
+    "generation_time_seconds": 4.588,
+    "memory_mb": 96.85,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q21",
+    "difficulty": "unanswerable",
+    "question": "What is the annual B.Tech tuition fee and hostel fee structure prescribed by AICTE in this curriculum document?",
+    "expected_answer": "Refusal: The document does not contain tuition fee or hostel fee information.",
+    "actual_answer": "This information could not be found in the supplied document.",
+    "answerable": false,
+    "refused": true,
+    "retrieved_pages": [
+      27,
+      141,
+      218,
+      12
+    ],
+    "ground_truth_pages": [],
+    "generated_citations": [],
+    "retrieved_passages": [
+      "[P.27 | sim=0.694] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n24\n\nSemester wise Structure and\nCurriculum for\nUG Course in\nComputer Science and Engineering\n(Engineering & Technology)",
+      "[P.141 | sim=0.677] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n138\n\nAlternative NPTEL/SWAYAM Course:\nS. No. NPTEL ID NPTEL Course Name\nInstructor\nHost Institute\n1\n12910600 CONSTITUTION OF INDIA\nAND\nENVIRONMENTAL\nGOVERNANCE:\nADMINISTRATIVE\nAND\nADJUDICATORY PROCESS\nPROF. SAIRAM\nBHAT,",
+      "[P.218 | sim=0.675] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n4\n\nALL INDIA COUNCIL FOR TECHNICAL EDUCATION\nNelson Mandela Marg, Vasant Kunj, New Delhi 110070\nwww.aicte-india.org",
+      "[P.12 | sim=0.671] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n9\n\n• Other Issues\n\n• Online offering of AICTE Model Curriculum Courses by\nExperts\n16\nAppendix -4: Recommendations for Possible Exits for a B.\nTech CSE\n\n198\n199\n17\nAppendix 5: Mathematics-III (for Computer Science &\nEngi"
+    ],
+    "response_time_seconds": 2.59,
+    "generation_time_seconds": 2.575,
+    "memory_mb": 96.85,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q22",
+    "difficulty": "unanswerable",
+    "question": "What is the minimum JEE Main percentile cutoff required for admission into B.Tech CSE under this 2022 curriculum?",
+    "expected_answer": "Refusal: Admission entrance exam cutoffs such as JEE Main percentiles are not specified in the curriculum document.",
+    "actual_answer": "The information could not be found in the supplied document.",
+    "answerable": false,
+    "refused": true,
+    "retrieved_pages": [
+      24,
+      201,
+      26,
+      21
+    ],
+    "ground_truth_pages": [],
+    "generated_citations": [],
+    "retrieved_passages": [
+      "[P.24 | sim=0.704] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n21\n\nCSE Core Courses\nFor the B Tech CSE program, students need to do as part of their common 1st year curriculum a course\non programming (“Introduction to Programming”) and two Math courses.\n\nThe list of core courses re",
+      "[P.201 | sim=0.685] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n198\n\nAppendix 5\nRecommendations for Possible Exits for a B Tech CSE\n\nPreamble\nNEP2020 suggests that a student should have multiple exits.\n\nThis note suggests a possibility for B Tech CSE\nstudents.\n\nIt should be emphasiz",
+      "[P.26 | sim=0.668] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n23\n\nMicro Specializations (and Professional Electives)\nBesides the core courses, programs normally have professional elective courses, which HEIs decide.\n\nIt\nis possible to use the electives to provide a limited special",
+      "[P.21 | sim=0.650] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n18\n\nFramework for CSE Curriculum Design\n\nContext and Background\nComputer Science has changed considerably in the last few years with areas like Machine Learning and\nCloud computing becoming much more important.\n\nAt the "
+    ],
+    "response_time_seconds": 3.115,
+    "generation_time_seconds": 3.095,
+    "memory_mb": 84.48,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q23",
+    "difficulty": "unanswerable",
+    "question": "What was the average placement package (CTC) in INR LPA for CSE graduates in 2023 mentioned in this report?",
+    "expected_answer": "Refusal: Placement salary packages or 2023 placement statistics are not present in this curriculum PDF.",
+    "actual_answer": "This information could not be found in the supplied document.",
+    "answerable": false,
+    "refused": true,
+    "retrieved_pages": [
+      24,
+      25,
+      26,
+      201
+    ],
+    "ground_truth_pages": [],
+    "generated_citations": [],
+    "retrieved_passages": [
+      "[P.24 | sim=0.629] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n21\n\nCSE Core Courses\nFor the B Tech CSE program, students need to do as part of their common 1st year curriculum a course\non programming (“Introduction to Programming”) and two Math courses.\n\nThe list of core courses re",
+      "[P.25 | sim=0.625] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n22\n\nCoverage of CS Graduate Attributes by the Core Courses\nThis table summarizes which CS GAs different courses contribute to. For each GA, list of main courses is\ngiven – these are the courses which directly contribute",
+      "[P.26 | sim=0.621] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n23\n\nMicro Specializations (and Professional Electives)\nBesides the core courses, programs normally have professional elective courses, which HEIs decide.\n\nIt\nis possible to use the electives to provide a limited special",
+      "[P.201 | sim=0.621] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n198\n\nAppendix 5\nRecommendations for Possible Exits for a B Tech CSE\n\nPreamble\nNEP2020 suggests that a student should have multiple exits.\n\nThis note suggests a possibility for B Tech CSE\nstudents.\n\nIt should be emphasiz"
+    ],
+    "response_time_seconds": 2.815,
+    "generation_time_seconds": 2.801,
+    "memory_mb": 84.55,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q24",
+    "difficulty": "unanswerable",
+    "question": "How many GPU servers and NVIDIA A100 nodes must a university purchase to get AICTE approval for the Machine Learning course?",
+    "expected_answer": "Refusal: The document does not specify GPU server or NVIDIA A100 hardware procurement requirements.",
+    "actual_answer": "This information could not be found in the supplied document.",
+    "answerable": false,
+    "refused": true,
+    "retrieved_pages": [
+      176,
+      175,
+      151,
+      131
+    ],
+    "ground_truth_pages": [],
+    "generated_citations": [],
+    "retrieved_passages": [
+      "[P.176 | sim=0.689] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n173\n\ndomain/distribution shift etc. using\nthe popular ML/DL algorithms.\n\nLaboratory experiments to appreciate\nthe utility\nComputer Vision or\nNatural Language\nProcessing (Full)\n- To introduce a sub-area of\nArtificial Int",
+      "[P.175 | sim=0.681] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n172\n\nPrepared by: Pankaj Jalote (IIIT-Delhi), Raghu Reddy (IIIT Hyderabad), Vinay Kulkarni (TCS),\nMeenakshi Dsouza (IIIT Bangalore)\n******\n2.\n\nMachine Learning Micro Specialization\nGoal: The aim of this specialization i",
+      "[P.151 | sim=0.679] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n148\n\nDetailed Contents for Desirable Learning Outcomes:\nModule (appx\nduration in weeks)\nTopics\nPedagogy/\nteaching\nsuggestions\nLab / assignment / practice\nModule D1: SDN\nand data center\nnetworking\nData center network des",
+      "[P.131 | sim=0.671] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n128\n\nNotes on Exercises/Labs/Home works:\n\n1.\n\nUse iPython/Jupyter notebooks to hand out assignments; such notebooks allow embedding\ninstructions/videos/etc., making it easy for instructors, students as well as TAs\n2.\n\nI"
+    ],
+    "response_time_seconds": 2.83,
+    "generation_time_seconds": 2.811,
+    "memory_mb": 84.68,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  },
+  {
+    "question_id": "Q25",
+    "difficulty": "unanswerable",
+    "question": "What is the exact date of the 2025 AICTE annual convocation ceremony mentioned in the appendix?",
+    "expected_answer": "Refusal: No 2025 convocation ceremony date is mentioned in the document.",
+    "actual_answer": "This information could not be found in the supplied document.",
+    "answerable": false,
+    "refused": true,
+    "retrieved_pages": [
+      191,
+      185,
+      218,
+      19
+    ],
+    "ground_truth_pages": [],
+    "generated_citations": [],
+    "retrieved_passages": [
+      "[P.191 | sim=0.613] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n188\n\n• Ethical human conduct\nHaving Competence and Capabilities for Maintaining Health and Hygiene\nAppreciation and aspiration for excellence (merit) and gratitude for all\n\nAICTE will conduct periodic assessment to asce",
+      "[P.185 | sim=0.609] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n182\n\nAppendix – II: A Guide to Induction Program\nIntroduction\nIn its 49th meeting, held on 14th March 2017, AICTE approved a package of measures for\nfurther improving the quality of technical education in the country. T",
+      "[P.218 | sim=0.595] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n4\n\nALL INDIA COUNCIL FOR TECHNICAL EDUCATION\nNelson Mandela Marg, Vasant Kunj, New Delhi 110070\nwww.aicte-india.org",
+      "[P.19 | sim=0.586] AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering\n\n16\n\nINDUCTION PROGRAM\nThe Essence and Details of Induction program can also be understood from the ‘Detailed\nGuide on Student Induction program’, as available on AICTE Portal,\n(Link:https://www.aicteindia.org/sites/defa"
+    ],
+    "response_time_seconds": 4.989,
+    "generation_time_seconds": 4.972,
+    "memory_mb": 84.9,
+    "correct": true,
+    "citation_correct": true,
+    "hallucinated": false,
+    "failure_reason": "",
+    "manual_override": null
+  }
+]
