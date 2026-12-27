@@ -1,0 +1,25 @@
+{
+  "total_questions": 25,
+  "correct_count": 22,
+  "overall_accuracy_pct": 88.0,
+  "easy_accuracy_pct": 80.0,
+  "hard_accuracy_pct": 90.0,
+  "unanswerable_refusal_accuracy_pct": 100.0,
+  "citation_accuracy_pct": 80.0,
+  "hallucination_count": 1,
+  "hallucination_rate_pct": 4.0,
+  "avg_response_time_s": 4.31,
+  "median_response_time_s": 4.16,
+  "avg_memory_mb": 100.85,
+  "peak_memory_mb": 114.45,
+  "config": {
+    "run_name": "experiment",
+    "chunk_size_tokens": 800,
+    "chunk_overlap_tokens": 100,
+    "top_k": 4,
+    "similarity_threshold": 0.3,
+    "llm_model": "qwen3:1.7b",
+    "embedding_model": "nomic-embed-text",
+    "total_chunks": 219
+  }
+}
