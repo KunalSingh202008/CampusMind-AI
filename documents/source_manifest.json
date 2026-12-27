@@ -1,0 +1,15 @@
+{
+  "documents": [
+    {
+      "filename": "AICTE_UG_CSE.pdf",
+      "title": "Model Curriculum for UG Degree Course in Computer Science and Engineering (Engineering & Technology) 2022",
+      "publisher": "All India Council for Technical Education (AICTE), New Delhi",
+      "source_url": "https://www.aicte.gov.in/sites/default/files/Model_Curriculum/AICTE%20-%20UG%20CSE.pdf",
+      "page_count": 218,
+      "file_size_bytes": 2893803,
+      "local_path": "documents/sample/AICTE_UG_CSE.pdf",
+      "verified": true,
+      "notes": "Official publicly accessible AICTE curriculum document used for RAG indexing and 25-question evaluation."
+    }
+  ]
+}
