@@ -1,0 +1,25 @@
+{
+  "total_questions": 25,
+  "correct_count": 23,
+  "overall_accuracy_pct": 92.0,
+  "easy_accuracy_pct": 90.0,
+  "hard_accuracy_pct": 90.0,
+  "unanswerable_refusal_accuracy_pct": 100.0,
+  "citation_accuracy_pct": 90.0,
+  "hallucination_count": 0,
+  "hallucination_rate_pct": 0.0,
+  "avg_response_time_s": 7.903,
+  "median_response_time_s": 6.16,
+  "avg_memory_mb": 170.04,
+  "peak_memory_mb": 180.17,
+  "config": {
+    "run_name": "baseline",
+    "chunk_size_tokens": 500,
+    "chunk_overlap_tokens": 100,
+    "top_k": 4,
+    "similarity_threshold": 0.3,
+    "llm_model": "qwen3:1.7b",
+    "embedding_model": "nomic-embed-text",
+    "total_chunks": 234
+  }
+}
