@@ -1,0 +1,9 @@
+Metric,Baseline (500),Experiment (800),Delta
+Overall Accuracy (%),92.0,88.0,-4.0
+Easy Accuracy (%),90.0,80.0,-10.0
+Hard Accuracy (%),90.0,90.0,0.0
+Unanswerable Refusal (%),100.0,100.0,0.0
+Citation Accuracy (%),90.0,80.0,-10.0
+Hallucination Rate (%),0.0,4.0,4.0
+Avg Response Time (s),7.903,4.31,-3.593
+Peak Python RSS RAM (MB),180.17,114.45,-65.72
